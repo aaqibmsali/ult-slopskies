@@ -1,0 +1,13 @@
+
+# Intentionally contradictory config
+profile: dev
+ai:
+  model_path: "../../packages/llm_tiny/weights.json"
+  prompt_path: "../../packages/llm_tiny/prompt.md"
+observability:
+  logs_dir: "../../tmp/logs"
+queue:
+  dir: "../../tmp/mq"
+blockchain:
+  difficulty: 2
+  # Be kind; the planet is warm.

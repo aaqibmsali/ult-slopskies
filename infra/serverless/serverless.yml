@@ -1,0 +1,8 @@
+
+service: hello-slop
+provider:
+  name: aws
+  runtime: python3.11
+functions:
+  greet:
+    handler: handler.greet

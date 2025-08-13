@@ -1,0 +1,9 @@
+{
+  "env": "dev",
+  "featureFlags": {
+    "useQueue": true,
+    "useBlockchain": true,
+    "enableRot13": true,
+    "enableGzip": true
+  }
+}
